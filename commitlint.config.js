@@ -16,6 +16,7 @@ export default {
         "result",
         "events",
         "errors",
+        "http",
       ],
     ],
     "subject-empty": [2, "never"],
