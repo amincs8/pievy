@@ -17,6 +17,7 @@ export default {
         "events",
         "errors",
         "http",
+        "serialize",
       ],
     ],
     "subject-empty": [2, "never"],
